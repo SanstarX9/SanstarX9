@@ -20,14 +20,6 @@ I use this GitHub profile as an engineering portfolio: small projects, learning 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-## Featured Work
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Clickable-image](https://github.com/SanstarX9/Clickable-image) | HTML practice project with image interaction | Needs documentation and structure improvements |
-| [Clickableimage](https://github.com/SanstarX9/Clickableimage) | Web fundamentals practice | Candidate for cleanup and README upgrade |
-| [gitam-website-css](https://github.com/SanstarX9/gitam-website-css) | CSS layout practice | Good target for responsive layout refinement |
-| [gitam-website-with-div](https://github.com/SanstarX9/gitam-website-with-div) | HTML structure practice | Good target for semantic HTML improvement |
 
 ## Engineering Principles
 
